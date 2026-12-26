@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "quickcmd",
+  "version": "${version}",
+  "name": "Quick Command",
+  "description": "По нажатию клавиши отправляет заданную команду напрямую серверу. Для сингла с читами.",
+  "authors": ["Zim"],
+  "license": "MIT",
+  "icon": "assets/quickcmd/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.zim.quickcmd.QuickCmdClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
