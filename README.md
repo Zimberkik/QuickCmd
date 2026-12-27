@@ -50,3 +50,6 @@ QuickCmd\
   src\main\resources\assets\quickcmd\lang\{en_us,ru_ru}.json
   tools\gradle-8.11.1\
 ```
+## Лицензия
+
+MIT — делай что хочешь, только сохраняй копирайт. См. [LICENSE](LICENSE).
